@@ -1,0 +1,6 @@
+{
+  "name": "SiteGuard — Website Security Checker",
+  "description": "Passive defensive website security posture checker inspecting HTTP security headers, TLS certificates, cookie flags, DNS email protection, and providing server hardening fixes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
